@@ -6,6 +6,17 @@ IFRS (Uluslararası Finansal Raporlama Standartları) süreçleri için yapay ze
 
 ```
 IFRS-AI-Agents/
+├── ifrs-15/           # IFRS 15 ajanı: sistem istemi, prosedürler, fark listeleri, şablonlar
+│   ├── agent/         # Ajanın sistem istemi
+│   ├── procedures/    # Adım 0 (başlangıç çerçevesi), beş adım modeli, kesim testleri
+│   ├── baselines/     # VUK, BOBİ FRS, US GAAP (ASC 606) → IFRS 15 fark listeleri
+│   ├── templates/     # Karşı taraf soru ve teyit şablonları
+│   ├── sectors/       # Sektör modülleri
+│   ├── checklists/    # Dipnot kontrol listesi
+│   └── tests/         # Vaka şablonu
+├── design/            # Tasarım dokümanı (DESIGN-TR.md)
+├── ONBOARDING.md      # Uzman katkıcı için başlangıç rehberi
+├── REVIEW-CHECKLIST-TR.md  # Uzman incelemesi bekleyen konular
 ├── src/ifrs_agents/   # Ajan kodları
 ├── tests/             # Testler
 ├── docs/              # Dokümantasyon ve notlar
@@ -13,6 +24,14 @@ IFRS-AI-Agents/
 ├── .env.example       # Ortam değişkenleri şablonu
 └── requirements.txt   # Python bağımlılıkları
 ```
+
+## Standartlar
+
+| Standart | Durum | Klasör |
+| --- | --- | --- |
+| IFRS 15 Müşteri Sözleşmelerinden Hasılat | Taslak, uzman incelemesi bekleniyor | [`ifrs-15/`](ifrs-15/) |
+
+Tasarım için [`design/DESIGN-TR.md`](design/DESIGN-TR.md), katkı için [`ONBOARDING.md`](ONBOARDING.md) ve [`REVIEW-CHECKLIST-TR.md`](REVIEW-CHECKLIST-TR.md) dosyalarına bakın.
 
 ## Kurulum
 
